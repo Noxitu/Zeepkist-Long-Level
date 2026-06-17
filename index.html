@@ -7,9 +7,9 @@
     <body>
         <div id="download">
             <button onclick="download()">Download</button>
-            <button onclick="confirm('Shuffle list?') && shuffle_order()">Shuffle</button>
-            <button onclick="confirm('Clear list?') && init_order(false)">Clear</button>
-            <button onclick="confirm('Override list?') && init_order(true)">Add all</button>
+            <button onclick="shuffle_order()">Shuffle</button>
+            <button onclick="init_order(false)">Clear</button>
+            <button onclick="init_order(true)">Add all</button>
             <br>
             <br><input type="checkbox" checked id="remove-fin" name="remove-fin"><label for="remove-fin">Remove finish forcefields (1616)?</label>
             <br><input type="checkbox" id="new-uid" name="new-uid"><label for="new-uid">Assign new block UID?</label>
