@@ -53,7 +53,7 @@ function handle_block(block)
 
 async function parse_blueprint()
 {
-    const blueprint_level = await fetch("/parts/Maki1.zeeplevel").then(res => res.json())
+    const blueprint_level = await fetch("parts/Maki1.zeeplevel").then(res => res.json())
 
     const template = {...blueprint_level}
     delete template["blox"]
