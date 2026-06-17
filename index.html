@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Long Mep</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div id="download">
+            <button onclick="download()">Download</button>
+            <button onclick="confirm('Shuffle list?') && shuffle_order()">Shuffle</button>
+            <button onclick="confirm('Clear list?') && init_order(false)">Clear</button>
+            <button onclick="confirm('Override list?') && init_order(true)">Add all</button>
+        </div>
+        <div id="order"></div>
+        <div id="right">
+            <div id="info"></div>
+            <div id="levels"></div>
+        </div>
+    </body>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+    <script src="https://code.jquery.com/ui/1.14.2/jquery-ui.js"></script>
+    <script src="script.mjs" type="module"></script>
+</html>
