@@ -21,13 +21,13 @@ html, body {
     top: 0;
     left: 0;
     width: 400px;
-    height: 100px;
+    height: 140px;
     background: #bbb;
 }
 
 #order {
     position: fixed;
-    top: 100px;
+    top: 140px;
     left: 0;
     bottom: 0;
     width: 400px;

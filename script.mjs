@@ -455,19 +455,13 @@ function downloadFile(content, fileName, contentType) {
 }
 
 window.download = async function() {
-    {
-        const x = []
-        for (const div of document.querySelectorAll("#order > div")) {
-            const hash = div.dataset.hash
-
-            x.push(LEVELS[hash].name)
-        }
-
-        alert(x.join(" "))
-        return
-    }
-
     const template = {...(await BLUEPRINT_DATA)["template"]}
+
+    const setting_remove_fin = document.querySelector("#remove-fin").checked
+    const new_uid = document.querySelector("#new-uid").checked
+
+    console.log(setting_remove_fin)
+    console.log(new_uid)
 
     const result = {...template}
 
@@ -483,10 +477,15 @@ window.download = async function() {
 
         for (let block of blox) {
             block = JSON.parse(JSON.stringify(block))
-            // block.u = `${level_idx}__${block_idx}`
+
+            if (new_uid)
+            {
+                block.u = `${level_idx}__${block_idx}`
+            }
+
             block.p.z += level_idx * 400
 
-            if (REMOVE_BLOCKS[block.i] !== true)
+            if (setting_remove_fin == false || REMOVE_BLOCKS[block.i] !== true)
                 result.blox.push(block)
 
             block_idx += 1
